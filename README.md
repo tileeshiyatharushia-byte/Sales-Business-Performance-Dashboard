@@ -44,3 +44,7 @@ Personal Data Analytics Portfolio Project.
 Tharushi Tileeshiya
 
 **Specialization:** Information Systems Engineering Undergraduate
+
+## Dashboard Preview
+
+![Sales Dashboard](Sales_Dashboard.png)
